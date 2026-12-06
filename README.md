@@ -276,7 +276,10 @@ plants-vs-zombies-demo/
 | Day 6：关卡系统 | ⬜ 计划中 | — |
 | Day 7：音效设置 | ⬜ 计划中 | — |
 
-详细变更记录见 [CHANGELOG.md](./CHANGELOG.md)。
+每天的完整开发记录、技术决策、踩坑经验与提交信息，见 **[DEVELOPMENT_LOG.md](./DEVELOPMENT_LOG.md)**。
+详细变更记录见 [CHANGELOG.md](./CHANGELOG.md)，已知问题见 [KNOWN_ISSUES.md](./KNOWN_ISSUES.md)。
+
+> 📌 **项目公约**：后续每一次修改都必须记录到 `DEVELOPMENT_LOG.md`，并同步提交、推送到 GitHub `main` 分支。
 
 ---
 
