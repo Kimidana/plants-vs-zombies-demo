@@ -1,0 +1,21 @@
+{
+  "name": "plants-vs-zombies-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A learning demo of classic Plants vs Zombies tower defense gameplay, built with Vite + TypeScript + Canvas.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:endgame": "node tests/e2e-endgame.mjs",
+    "test": "node tests/e2e.mjs && node tests/e2e-endgame.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
